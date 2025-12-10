@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<div class="header">
+    <h3 class="dash-title">Your Task Dashboard </h3>
+    <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<div class="task-container">
+
+    <div class="box pending">
+        <h3>🕒Pending Tasks</h3>
+        <div id="pendingTasks"></div>
+    </div>
+
+    <div class="box completed">
+        <h3>✅Completed Tasks</h3>
+        <div id="completedTasks"></div>
+    </div>
+
+</div>
+
+<button class="add-btn" onclick="addTask()">+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
